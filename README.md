@@ -59,10 +59,10 @@ Python · pandas · NumPy · scikit-learn · statsmodels · matplotlib · seabor
 
 This was a 5-person group project. Full author contributions are documented in `03-FinalProject.ipynb`. My role (**Elon Mei**) covered:
 
-- Data curation and preprocessing
-- Methodology design for the regression and Random Forest pipelines
-- Programming and statistical analysis
-- Writing of the original draft
+- Final data cleaning in pandas, from 1,534 records to 1,360, with checks for duplicates, outliers and missing values
+- Sample overview and missing-value analysis
+- Hypothesis, and the discussion and conclusion sections
+- Methods and statistical models, together with the team
 
 ## Acknowledgments
 
